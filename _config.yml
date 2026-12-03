@@ -1,0 +1,15 @@
+title: "Архив секретных материалов"
+description: "Архив русскоязычных артефактов по вселенной The X-Files"
+
+url: "https://spider4216.github.io"
+baseurl: "/x-files-archive"
+
+lang: ru
+
+markdown: kramdown
+
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
