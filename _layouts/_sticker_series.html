@@ -1,0 +1,44 @@
+---
+layout: default
+---
+
+<article class="sticker-series">
+
+    <h1>{{ page.title }}</h1>
+
+    <div class="series-description">
+        {{ content }}
+    </div>
+
+    <section class="sticker-collection">
+
+        <h2>Коллекция наклеек</h2>
+
+        {% assign series_stickers = site.stickers | where: "series", page.slug | sort: "number" %}
+
+        {% if series_stickers.size > 0 %}
+
+            <div class="sticker-gallery">
+
+                {% for sticker in series_stickers %}
+
+                    <div class="sticker-item">
+                        <a href="{{ sticker.url | relative_url }}">
+                            <h3>{{ sticker.title }}</h3>
+                            <p>№ {{ sticker.number }}</p>
+                        </a>
+                    </div>
+
+                {% endfor %}
+
+            </div>
+
+        {% else %}
+
+            <p>Наклейки этой серии пока не добавлены.</p>
+
+        {% endif %}
+
+    </section>
+
+</article>

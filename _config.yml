@@ -13,3 +13,12 @@ theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+
+collections:
+  sticker_series:
+    output: true
+    permalink: /stickers/:name/
+
+  stickers:
+    output: true
+    permalink: /stickers/:series/:name/
