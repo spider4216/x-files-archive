@@ -21,4 +21,4 @@ collections:
 
   stickers:
     output: true
-    permalink: /stickers/:series/:name/
+    permalink: /stickers/:path/
